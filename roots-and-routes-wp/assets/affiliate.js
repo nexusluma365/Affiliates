@@ -42,7 +42,7 @@
       showStatus('err', error.message);
     } finally {
       submit.disabled = false;
-      submit.textContent = 'Create my affiliate link';
+      submit.textContent = 'Claim my affiliate link';
     }
   });
 })();

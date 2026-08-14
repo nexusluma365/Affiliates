@@ -27,19 +27,19 @@ $affiliate_url = home_url('/affiliate/');
   <section class="section" id="offer">
     <div class="container">
       <div class="section-header">
-        <p class="eyebrow">Private Flight Savings</p>
-        <h2>Unlock <span>Private Flight Savings</span></h2>
-        <p class="section-copy">This is early access to a private travel-savings membership. Start with 7 days free, unlock flight-saving tools today, and keep access for only $11/month after your trial unless you cancel.</p>
+        <p class="eyebrow">Stop guessing before you book</p>
+        <h2>Unlock <span>Smarter Trips</span> And Private Flight Savings</h2>
+        <p class="section-copy">Every expensive trip starts with missing information. Roots &amp; Routes helps you spot smarter routes, better timing, and real destination costs before your money is already gone. Start free for 7 days, then keep your travel advantage for only $11/month.</p>
       </div>
 
       <div class="offer-grid">
         <div class="offer-card">
           <div class="offer-badge"><i class="fa-solid fa-gift"></i> Early Access Bundle</div>
           <img class="offer-product-image" src="<?php echo esc_url(rar_asset('iphone-mockup.png')); ?>" alt="Roots and Routes app preview on iPhone">
-          <div class="offer-title">Start Free. <span>Save Before You Book.</span></div>
-          <p class="offer-copy">Start your 7-day trial today and unlock a private travel-savings dashboard built to help you compare smarter flight timing, cheaper routes, destination costs, and budget-friendly trip ideas before public launch.</p>
-          <div class="reward-box"><strong>Private Flight Savings Access</strong><span>Your card is securely authorized through Stripe. You pay $0 today, get immediate access, and continue for only $11/month after 7 days unless you cancel before renewal.</span></div>
-          <a href="#signup" class="btn-accent signup-trigger"><i class="fa-solid fa-passport"></i> Start My 7-Day Free Trial</a>
+          <div class="offer-title">Stop Overpaying. <span>Plan Like An Insider.</span></div>
+          <p class="offer-copy">Most travelers find out what they should have booked after they land. Roots &amp; Routes gives you the advantage before you buy: smarter timing, cheaper route ideas, destination cost clues, and trip guidance built to protect your budget.</p>
+          <div class="reward-box"><strong>Your Travel Advantage Starts Today</strong><span>Pay $0 today, unlock immediate access, and use the next 7 days to plan with more confidence. Keep access for $11/month after the trial unless you cancel before renewal.</span></div>
+          <a href="#signup" class="btn-accent signup-trigger"><i class="fa-solid fa-passport"></i> Start My 7-Day Travel Advantage</a>
           <p class="btn-note"><i class="fa-solid fa-circle-check"></i> $0 today • 7-day free trial • then $11/month • cancel anytime</p>
         </div>
 
@@ -78,9 +78,9 @@ $affiliate_url = home_url('/affiliate/');
   <section class="section final-cta" id="cta">
     <div class="container">
       <div class="cta-box">
-        <p class="eyebrow">Unlock Your Flight Savings</p>
-        <h2>Stop Overpaying <span>For Flights</span></h2>
-        <p class="section-copy">Join before public launch, start your 7-day free trial, and unlock private tools that help you plan cheaper, smarter trips before you book.</p>
+        <p class="eyebrow">Your next trip should not punish your wallet</p>
+        <h2>Book With Confidence. <span>Travel With More Money Left.</span></h2>
+        <p class="section-copy">Join before public launch and use your 7-day free trial to make your next trip smarter before the prices, tourist traps, and surprise costs get a vote.</p>
         <a href="#signup" class="btn-accent signup-trigger"><small>7-Day Trial Access</small><span><i class="fa-solid fa-plane-departure"></i> Start My 7-Day Free Trial</span></a>
         <p class="btn-note" style="justify-content:center;"><i class="fa-solid fa-shield-halved"></i> $0 today • 7-day free trial • then $11/month • cancel anytime before renewal</p>
       </div>
