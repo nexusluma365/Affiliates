@@ -2,13 +2,10 @@
   "name": "roots-and-routes",
   "version": "1.0.0",
   "private": true,
-  "description": "Roots & Routes landing page with Netlify and Stripe embedded checkout.",
+  "description": "Roots & Routes affiliate signup page with Netlify and Rewardful.",
   "scripts": {
     "dev": "netlify dev",
-    "check": "node --check netlify/functions/create-embedded-checkout-session.js && node --check netlify/functions/create-rewardful-affiliate.js"
-  },
-  "dependencies": {
-    "stripe": "^18.0.0"
+    "check": "node --check netlify/functions/create-rewardful-affiliate.js"
   },
   "devDependencies": {
     "netlify-cli": "^17.38.1"
